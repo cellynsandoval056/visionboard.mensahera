@@ -15,31 +15,6 @@ html, body { height: 100%; overflow: hidden; background: #bfeaf2; color: var(--d
 button { font: inherit; color: inherit; cursor: pointer; }
 button:focus-visible { outline: 3px solid #e2a62c; outline-offset: 3px; }
 
-/* ---------- Greeting ---------- */
-#greeting {
-  position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 20px;
-  background: radial-gradient(circle at 50% 25%, #fff 0, var(--cyan) 35%, var(--aqua) 100%);
-  transition: opacity .8s, visibility .8s;
-}
-#greeting.gone { opacity: 0; visibility: hidden; }
-.greet-card {
-  width: min(480px, 100%); text-align: center; padding: 38px 26px; border-radius: 28px;
-  background: rgba(255,255,255,.82); border: 2px solid #fff;
-  box-shadow: 0 0 50px rgba(255,255,255,.9), 0 20px 50px rgba(17,87,107,.25);
-}
-.greet-kicker { color: #a97c17; font-weight: 700; letter-spacing: .08em; }
-.greet-card h1 { font: 400 clamp(2.2rem, 9vw, 3.2rem)/1.2 var(--script); margin: 12px 0; }
-.greet-card #greetText { font: 600 1.45rem/1.4 var(--hand); min-height: 4.2rem; }
-#yesBtn {
-  margin-top: 16px; padding: 12px 60px; border: 0; border-radius: 40px;
-  font-weight: 700; font-size: 1.4rem; letter-spacing: .15em; color: #fff;
-  background: linear-gradient(135deg, #2aa7bd, #11576b);
-  box-shadow: 0 0 22px var(--gold); animation: pulse 2s ease-in-out infinite;
-}
-.dots { display: flex; justify-content: center; gap: 10px; margin-top: 20px; }
-.dots i { width: 11px; height: 11px; border-radius: 50%; background: var(--silver); transition: .3s; }
-.dots i.on { background: #e2a62c; box-shadow: 0 0 10px #e2a62c; }
-
 /* ---------- Stage (zoom and pan) ---------- */
 #app, #viewport { position: fixed; inset: 0; }
 #viewport { overflow: hidden; touch-action: none; cursor: grab; }
@@ -162,17 +137,17 @@ button:focus-visible { outline: 3px solid #e2a62c; outline-offset: 3px; }
    CINEMATIC TECH THEME
    Delete this whole section to return to the light scrapbook.
    ========================================================== */
-:root { --neon: #35e6ff; --amber: #ffc46b; --ink: #e8f8ff; --glass: rgba(9,24,44,.82); --line: rgba(53,230,255,.45); }
-html, body { background: #02060f; color: var(--ink); }
+:root { --neon: #6ff3ff; --amber: #ffc46b; --ink: #e8f8ff; --glass: rgba(3,55,72,.84); --line: rgba(53,230,255,.45); }
+html, body { background: #022c3c; color: var(--ink); }
 button:focus-visible { outline-color: var(--amber); }
 
 /* Background: night sky, teal and amber light, grid floor */
 #board { box-shadow: 0 0 90px rgba(53,230,255,.22); }
 .sky { background:
-  radial-gradient(ellipse at 50% 48%, rgba(30,190,220,.38), transparent 42%),
+  radial-gradient(ellipse at 50% 48%, rgba(120,245,255,.45), transparent 42%),
   radial-gradient(ellipse at 100% 100%, rgba(255,140,60,.28), transparent 45%),
-  radial-gradient(ellipse at 0 0, rgba(70,90,255,.25), transparent 45%),
-  linear-gradient(#030916, #08203a 55%, #04101f); }
+  radial-gradient(ellipse at 0 0, rgba(40,200,230,.3), transparent 45%),
+  linear-gradient(#054d66, #0b8ea3 52%, #033a4e); }
 .sky::after { content: ""; position: absolute; inset: 0;
   background: linear-gradient(rgba(53,230,255,.09) 1px, transparent 1px) 0 0 / 40px 40px,
               linear-gradient(90deg, rgba(53,230,255,.09) 1px, transparent 1px) 0 0 / 40px 40px; }
@@ -191,7 +166,7 @@ button:focus-visible { outline-color: var(--amber); }
 .photo:nth-child(even) .tape { background: var(--amber); box-shadow: 0 0 14px var(--amber); }
 
 /* Centerpiece */
-.center { background: linear-gradient(160deg, rgba(12,34,60,.96), rgba(4,12,26,.96)); border: 1px solid var(--neon);
+.center { background: linear-gradient(160deg, rgba(6,74,94,.96), rgba(2,40,56,.96)); border: 1px solid var(--neon);
   border-radius: 26px; outline: 1px solid var(--line); outline-offset: 10px;
   box-shadow: 0 0 80px rgba(53,230,255,.35), inset 0 0 50px rgba(53,230,255,.12); }
 .brand { font-family: var(--script); font-size: 46px; font-weight: 800; color: var(--neon); text-shadow: 0 0 20px rgba(53,230,255,.85); }
@@ -211,19 +186,61 @@ button:focus-visible { outline-color: var(--amber); }
 .spark { text-shadow: 0 0 10px var(--neon), 0 0 20px var(--neon); }
 .cloud { opacity: .07; }
 
-/* Controls, pop-up and greeting */
-.controls, .modal-card, .greet-card { background: var(--glass); border: 1px solid var(--line); box-shadow: 0 0 40px rgba(53,230,255,.25); }
+/* Controls and pop-up */
+.controls, .modal-card { background: var(--glass); border: 1px solid var(--line); box-shadow: 0 0 40px rgba(53,230,255,.25); }
 .controls button, #closeModal { background: rgba(53,230,255,.13); color: var(--ink); }
 .controls button:hover { background: var(--neon); color: #03101c; }
-#closeModal { background: #0a1d34; z-index: 2; }
-#modal { background: rgba(1,5,12,.86); }
-.modal-card { background: #081a30; border-radius: 18px; }
+#closeModal { background: #064458; z-index: 2; }
+#modal { background: rgba(1,30,42,.88); }
+.modal-card { background: #06394c; border-radius: 18px; }
 #modalTitle { font-size: 1.7rem; color: var(--neon); margin: 14px 0 8px; }
 #modalPrayer { font-size: 1.2rem; font-weight: 500; }
 #modalVerse { color: var(--amber); }
-#greeting { background: radial-gradient(circle at 50% 30%, #12486a 0, #071a31 40%, #02060f 100%); }
-.greet-kicker { color: var(--amber); }
-.greet-card h1 { font-size: clamp(1.6rem, 7vw, 2.2rem); font-weight: 800; color: var(--neon); }
-.greet-card #greetText { font-size: 1.2rem; font-weight: 500; }
-#yesBtn { color: #03101c; background: linear-gradient(135deg, #7ff3ff, #25bfe8); box-shadow: 0 0 30px rgba(53,230,255,.8); }
-.dots i { background: #24405c; }
+
+/* ---------- Envelope screens ---------- */
+.screen { position: fixed; inset: 0; z-index: 30; overflow: auto; display: flex; flex-direction: column; align-items: center; padding: 20px; text-align: center; animation: fade .7s;
+  background: radial-gradient(circle at 50% 30%, #1fb6c9 0, #08647a 45%, #022c3c 100%); }
+.screen > * { margin: auto 0; }
+#screen3 > .arena { margin: auto 0 8px; }
+#screen3 > .hint { margin: 0 0 auto; }
+.kicker { color: var(--amber); font: 600 .85rem var(--script); letter-spacing: .25em; }
+.surprise { animation: pop .6s ease; }
+.surprise h1 { font: 400 clamp(2rem, 9vw, 3.4rem)/1.25 "Great Vibes", cursive; margin: 8px 0 76px; text-shadow: 0 0 18px var(--neon); }
+.hint { margin-top: 24px; font-weight: 500; letter-spacing: .06em; }
+
+.envelope { --w: min(320px, 78vw); position: relative; display: block; width: var(--w); height: calc(var(--w) * .66); margin: 0 auto; border: 0; background: none; perspective: 900px;
+  filter: drop-shadow(0 18px 28px rgba(0,0,0,.45)) drop-shadow(0 0 22px rgba(111,243,255,.5)); animation: bob 3s ease-in-out infinite; }
+.envelope > span { position: absolute; display: block; }
+.back { inset: 0; background: #7fd8e2; border-radius: 10px; }
+.paper { left: 7%; right: 7%; top: 8%; height: 80%; padding-top: 14px; background: #fff; color: #08647a; border-radius: 8px; z-index: 1; font: 400 1.7rem "Great Vibes", cursive; transition: translate .8s .45s; }
+.front { inset: 0; z-index: 2; border-radius: 10px; background: linear-gradient(160deg, #c8f8fc, #6ed6e3); clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%); }
+.flap { left: 0; right: 0; top: 0; height: 58%; z-index: 3; transform-origin: top; background: linear-gradient(#a5eef5, #43bfd1); clip-path: polygon(0 0, 100% 0, 50% 100%); transition: transform .5s, z-index 0s .25s; }
+.seal { left: 50%; top: 56%; width: 56px; height: 56px; translate: -50% -50%; z-index: 4; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff0c4, #e0a32e); color: #5c3c05; font: 800 1.4rem/56px var(--script); transition: opacity .3s; }
+.envelope.open { animation: none; }
+.envelope.open .flap { transform: rotateX(180deg); z-index: 0; }
+.envelope.open .paper { translate: 0 -55%; }
+.envelope.open .seal { opacity: 0; }
+
+.letter { width: min(620px, 100%); padding: 34px clamp(20px, 6vw, 46px); border-radius: 22px; text-align: left; background: linear-gradient(#fbffff, #e2f9fb); color: #0b4556; border: 2px solid var(--neon); box-shadow: 0 0 50px rgba(111,243,255,.45); animation: pop .6s ease; }
+.letter .kicker { color: #8a6410; text-align: center; }
+.letter h2 { font: 400 clamp(2.3rem, 10vw, 3.2rem)/1.3 "Great Vibes", cursive; text-align: center; color: #08788f; outline: 0; }
+.letter p { line-height: 1.65; margin-top: 14px; }
+.letter .dear, .letter .sign { font-weight: 700; }
+.verse-card { margin-top: 24px; padding: 8px 18px 20px; text-align: center; border-radius: 16px; background: #c4f1f6; border: 1px dashed #08788f; }
+#verseText { font-size: 1.2rem; font-weight: 700; }
+#verseRef { margin-top: 6px; color: #7a5608; font-weight: 700; }
+
+.glow-btn { padding: 13px 34px; border: 0; border-radius: 40px; font-weight: 700; font-size: 1.15rem; letter-spacing: .08em; color: #032c38; background: linear-gradient(135deg, #b4fbff, #35d2e8); box-shadow: 0 0 26px rgba(111,243,255,.85); }
+#thanksBtn { display: block; margin: 26px auto 0; }
+
+/* YES travels around the envelope */
+.arena { position: relative; flex: none; width: min(460px, 100%); height: 390px; display: grid; place-items: center; }
+.arena .envelope { --w: min(300px, 70vw); animation: none; }
+.ask { position: absolute; z-index: 5; left: 0; right: 0; bottom: 12%; font: 800 1.25rem/1.35 var(--script); color: #04475a; letter-spacing: .06em; }
+#yesBtn { position: absolute; z-index: 6; left: 50%; top: 88%; translate: -50% -50%; min-width: 108px; transition: left .7s cubic-bezier(.5,-.3,.4,1.3), top .7s cubic-bezier(.5,-.3,.4,1.3), rotate .7s; }
+
+@keyframes bob { 50% { translate: 0 -10px; } }
+
+/* Goal explanations */
+.modal-card h4 { margin: 14px 0 4px; font: 600 .8rem var(--script); letter-spacing: .18em; text-transform: uppercase; color: var(--amber); }
+#modalAbout, #modalHow { line-height: 1.55; text-align: left; }
