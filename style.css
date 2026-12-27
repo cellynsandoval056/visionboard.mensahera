@@ -1,0 +1,229 @@
+:root {
+  --aqua: #3fc1d4;
+  --cyan: #c9f4f8;
+  --deep: #11576b;
+  --silver: #dfe7ec;
+  --gold: #f4d584;
+  --script: "Orbitron", "Segoe UI", sans-serif;
+  --hand: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --serif: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: #bfeaf2; color: var(--deep); font-family: var(--serif); }
+[hidden] { display: none !important; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid #e2a62c; outline-offset: 3px; }
+
+/* ---------- Greeting ---------- */
+#greeting {
+  position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 20px;
+  background: radial-gradient(circle at 50% 25%, #fff 0, var(--cyan) 35%, var(--aqua) 100%);
+  transition: opacity .8s, visibility .8s;
+}
+#greeting.gone { opacity: 0; visibility: hidden; }
+.greet-card {
+  width: min(480px, 100%); text-align: center; padding: 38px 26px; border-radius: 28px;
+  background: rgba(255,255,255,.82); border: 2px solid #fff;
+  box-shadow: 0 0 50px rgba(255,255,255,.9), 0 20px 50px rgba(17,87,107,.25);
+}
+.greet-kicker { color: #a97c17; font-weight: 700; letter-spacing: .08em; }
+.greet-card h1 { font: 400 clamp(2.2rem, 9vw, 3.2rem)/1.2 var(--script); margin: 12px 0; }
+.greet-card #greetText { font: 600 1.45rem/1.4 var(--hand); min-height: 4.2rem; }
+#yesBtn {
+  margin-top: 16px; padding: 12px 60px; border: 0; border-radius: 40px;
+  font-weight: 700; font-size: 1.4rem; letter-spacing: .15em; color: #fff;
+  background: linear-gradient(135deg, #2aa7bd, #11576b);
+  box-shadow: 0 0 22px var(--gold); animation: pulse 2s ease-in-out infinite;
+}
+.dots { display: flex; justify-content: center; gap: 10px; margin-top: 20px; }
+.dots i { width: 11px; height: 11px; border-radius: 50%; background: var(--silver); transition: .3s; }
+.dots i.on { background: #e2a62c; box-shadow: 0 0 10px #e2a62c; }
+
+/* ---------- Stage (zoom and pan) ---------- */
+#app, #viewport { position: fixed; inset: 0; }
+#viewport { overflow: hidden; touch-action: none; cursor: grab; }
+#viewport.dragging { cursor: grabbing; }
+#stage { position: absolute; left: 0; top: 0; width: 1600px; height: 1200px; transform-origin: 0 0; }
+#stage.smooth { transition: transform .35s ease; }
+
+/* ---------- Board (fixed 1600 × 1200 canvas, scaled as one piece) ---------- */
+#board { position: relative; width: 1600px; height: 1200px; overflow: hidden; box-shadow: 0 30px 80px rgba(17,87,107,.35); }
+.bg { position: absolute; pointer-events: none; }
+.sky { inset: 0; background:
+  radial-gradient(ellipse at 50% 45%, rgba(255,255,255,.95), transparent 45%),
+  linear-gradient(#8fd8ee 0%, #d9f8fb 50%, #9fe3e8 68%, #3fb5cb 100%); }
+.ocean { left: 0; right: 0; bottom: 0; height: 390px; opacity: .55; background:
+  repeating-radial-gradient(ellipse at 50% 140%, transparent 0 34px, rgba(255,255,255,.55) 36px 40px, transparent 42px 70px); }
+#decor, #photos { position: absolute; inset: 0; pointer-events: none; }
+#decor > * { position: absolute; }
+
+/* ---------- Polaroids ---------- */
+.photo {
+  position: absolute; z-index: 3; pointer-events: auto; border: 0; padding: 12px 12px 6px; background: #fff;
+  box-shadow: 0 10px 24px rgba(17,87,107,.3), inset 0 0 0 1px var(--silver);
+  transform: rotate(var(--r)) translateY(0);
+  animation: float var(--t) ease-in-out var(--d) infinite;
+  transition: box-shadow .3s, scale .3s;
+}
+.photo:hover, .photo:focus-visible { z-index: 6; scale: 1.07; box-shadow: 0 0 34px #fff, 0 0 60px var(--gold); }
+.photo svg, .photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo span { display: block; font: 700 27px/1.3 var(--hand); text-align: center; }
+.tape {
+  position: absolute; top: -15px; left: 50%; width: 112px; height: 30px; translate: -50% 0; rotate: -4deg;
+  background: repeating-linear-gradient(45deg, rgba(63,193,212,.65) 0 9px, rgba(255,255,255,.7) 9px 18px);
+}
+.photo:nth-child(even) .tape { rotate: 5deg; background: rgba(244,213,132,.82); }
+
+/* ---------- Centerpiece ---------- */
+.center {
+  position: absolute; z-index: 4; left: 545px; top: 380px; width: 510px; height: 475px;
+  display: flex; flex-direction: column; justify-content: center; text-align: center; padding: 18px 24px;
+  background: rgba(255,255,255,.93); border-radius: 46% 54% 48% 52% / 12% 10% 12% 10%;
+  border: 3px solid var(--gold); outline: 9px solid rgba(255,255,255,.75);
+  box-shadow: 0 0 70px 24px rgba(255,255,255,.85);
+}
+.brand { font-weight: 700; font-size: 54px; letter-spacing: .12em; color: #1b8fa8; }
+.center h2 { font-size: 52px; line-height: 1; letter-spacing: .04em; }
+.center h2 span { font-size: 108px; color: #b58620; text-shadow: 0 0 22px var(--gold); }
+.tagline { font: 700 29px/1.2 var(--hand); margin: 8px 0 12px; }
+.verse { font: italic 600 25px/1.3 var(--serif); border-top: 2px dashed var(--aqua); padding-top: 10px; }
+
+/* ---------- Scrapbook decorations ---------- */
+.phrase {
+  z-index: 5; padding: 5px 16px; white-space: nowrap; font: 700 27px/1.2 var(--hand);
+  background: #fffdf6; box-shadow: 0 4px 10px rgba(17,87,107,.25); rotate: var(--r);
+}
+.phrase.torn { clip-path: polygon(0 12%,8% 0,19% 10%,33% 1%,47% 9%,62% 0,76% 11%,90% 2%,100% 13%,97% 52%,100% 90%,88% 100%,73% 91%,58% 100%,44% 90%,29% 100%,15% 92%,0 100%,3% 50%); padding: 9px 20px; background: #fff; }
+.phrase.aqua { background: #bdf0f5; }
+.phrase.gold { background: #ffedb8; }
+.phrase.wrap { width: 158px; white-space: normal; text-align: center; }
+.note { z-index: 2; width: 158px; padding: 14px 8px; text-align: center; font: 600 21px/1.15 var(--hand); background: #fffbea; box-shadow: 0 6px 14px rgba(17,87,107,.22); rotate: var(--r); }
+.sticker { z-index: 5; line-height: 1; rotate: var(--r); filter: drop-shadow(0 0 6px #fff); }
+.spark { z-index: 5; color: #fff; text-shadow: 0 0 10px #fff, 0 0 18px var(--gold); animation: twinkle 2.4s ease-in-out infinite; }
+.cloud { width: 230px; height: 62px; border-radius: 60px; background: #fff; opacity: .8; animation: drift 14s ease-in-out infinite alternate; }
+.cloud::before, .cloud::after { content: ""; position: absolute; background: #fff; border-radius: 50%; }
+.cloud::before { width: 105px; height: 105px; left: 35px; top: -48px; }
+.cloud::after { width: 80px; height: 80px; right: 35px; top: -30px; }
+
+/* ---------- Flying butterflies ---------- */
+#butterflies { position: fixed; inset: 0; pointer-events: none; z-index: 8; overflow: hidden; }
+.fly { position: absolute; left: -60px; animation: flyAcross var(--t) linear var(--d) infinite; }
+.fly svg { display: block; width: var(--s); animation: flap .45s ease-in-out infinite alternate; }
+
+/* ---------- Controls ---------- */
+.controls {
+  position: fixed; z-index: 10; left: 50%; bottom: max(12px, env(safe-area-inset-bottom)); translate: -50% 0;
+  display: flex; gap: 6px; padding: 7px; border-radius: 40px; white-space: nowrap;
+  background: rgba(255,255,255,.9); box-shadow: 0 6px 20px rgba(17,87,107,.3);
+}
+.controls button { border: 0; background: var(--cyan); border-radius: 30px; min-width: 40px; height: 40px; padding: 0 13px; font-weight: 700; }
+.controls button:hover { background: var(--gold); }
+
+/* ---------- Modal ---------- */
+#modal { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px; background: rgba(9,59,76,.72); animation: fade .3s; }
+.modal-card {
+  position: relative; width: min(520px, 100%); max-height: 94vh; max-height: 94dvh; overflow: auto;
+  background: #fff; padding: 18px 18px 24px; text-align: center; border-radius: 8px;
+  box-shadow: 0 0 60px var(--cyan); animation: pop .35s ease;
+}
+#modalArt svg, #modalArt img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+#modalTitle { font: 400 2.4rem/1.3 var(--script); margin-top: 8px; }
+#modalPrayer { font: 600 1.45rem/1.35 var(--hand); }
+#modalVerse { font-style: italic; font-weight: 600; margin-top: 10px; color: #8a6410; }
+#closeModal { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: #fff; font-size: 26px; box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+
+@media (max-width: 560px) {
+  .controls button { padding: 0 9px; min-width: 36px; font-size: .9rem; }
+  #fullBtn, #replayBtn { font-size: 0; }
+  #fullBtn::after { content: "⛶"; font-size: 1.2rem; }
+  #replayBtn::after { content: "↺"; font-size: 1.3rem; }
+}
+
+@keyframes float { 0%,100% { transform: rotate(var(--r)) translateY(0); } 50% { transform: rotate(var(--r)) translateY(-9px); } }
+@keyframes pulse { 50% { scale: 1.06; } }
+@keyframes twinkle { 0%,100% { opacity: .2; scale: .7; } 50% { opacity: 1; scale: 1.2; } }
+@keyframes drift { to { translate: 70px 0; } }
+@keyframes flap { to { transform: scaleX(.35); } }
+@keyframes flyAcross {
+  0% { transform: translate(0, 0); } 25% { transform: translate(28vw, -70px); }
+  50% { transform: translate(55vw, 30px); } 75% { transform: translate(82vw, -50px); }
+  100% { transform: translate(112vw, 10px); }
+}
+@keyframes fade { from { opacity: 0; } }
+@keyframes pop { from { opacity: 0; scale: .85; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  #butterflies { display: none; }
+}
+
+/* ==========================================================
+   CINEMATIC TECH THEME
+   Delete this whole section to return to the light scrapbook.
+   ========================================================== */
+:root { --neon: #35e6ff; --amber: #ffc46b; --ink: #e8f8ff; --glass: rgba(9,24,44,.82); --line: rgba(53,230,255,.45); }
+html, body { background: #02060f; color: var(--ink); }
+button:focus-visible { outline-color: var(--amber); }
+
+/* Background: night sky, teal and amber light, grid floor */
+#board { box-shadow: 0 0 90px rgba(53,230,255,.22); }
+.sky { background:
+  radial-gradient(ellipse at 50% 48%, rgba(30,190,220,.38), transparent 42%),
+  radial-gradient(ellipse at 100% 100%, rgba(255,140,60,.28), transparent 45%),
+  radial-gradient(ellipse at 0 0, rgba(70,90,255,.25), transparent 45%),
+  linear-gradient(#030916, #08203a 55%, #04101f); }
+.sky::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(rgba(53,230,255,.09) 1px, transparent 1px) 0 0 / 40px 40px,
+              linear-gradient(90deg, rgba(53,230,255,.09) 1px, transparent 1px) 0 0 / 40px 40px; }
+.ocean { opacity: .6; height: 340px; transform-origin: bottom; transform: perspective(420px) rotateX(48deg);
+  background: repeating-linear-gradient(90deg, transparent 0 78px, var(--line) 78px 80px),
+              repeating-linear-gradient(transparent 0 48px, var(--line) 48px 50px);
+  -webkit-mask-image: linear-gradient(transparent, #000); mask-image: linear-gradient(transparent, #000); }
+
+/* Pictures: graded like film stills in glass frames */
+.photo { background: var(--glass); color: var(--ink); border-radius: 14px; padding: 9px 9px 5px;
+  box-shadow: 0 0 0 1px var(--line), 0 18px 36px rgba(0,0,0,.6), 0 0 22px rgba(53,230,255,.18); }
+.photo:hover, .photo:focus-visible { box-shadow: 0 0 0 2px var(--neon), 0 0 45px rgba(53,230,255,.7); }
+.photo svg, .photo img, #modalArt svg, #modalArt img { border-radius: 8px; filter: sepia(.18) saturate(1.2) contrast(1.18) brightness(.78); }
+.photo span { font-size: 21px; line-height: 1.9; letter-spacing: .02em; }
+.tape, .photo:nth-child(even) .tape { top: -3px; height: 5px; width: 90px; rotate: 0deg; border-radius: 4px; background: var(--neon); box-shadow: 0 0 14px var(--neon); }
+.photo:nth-child(even) .tape { background: var(--amber); box-shadow: 0 0 14px var(--amber); }
+
+/* Centerpiece */
+.center { background: linear-gradient(160deg, rgba(12,34,60,.96), rgba(4,12,26,.96)); border: 1px solid var(--neon);
+  border-radius: 26px; outline: 1px solid var(--line); outline-offset: 10px;
+  box-shadow: 0 0 80px rgba(53,230,255,.35), inset 0 0 50px rgba(53,230,255,.12); }
+.brand { font-family: var(--script); font-size: 46px; font-weight: 800; color: var(--neon); text-shadow: 0 0 20px rgba(53,230,255,.85); }
+.center h2 { font-family: var(--script); font-size: 36px; color: var(--ink); }
+.center h2 span { font-size: 104px; background: linear-gradient(#fff3d6, #ffab4a); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 0 16px rgba(255,170,70,.6)); }
+.tagline { font-size: 23px; line-height: 1.35; font-weight: 500; }
+.verse { font-size: 21px; color: var(--amber); border-top: 1px solid var(--line); }
+
+/* Labels and notes as interface chips */
+.phrase, .phrase.aqua, .phrase.gold, .phrase.torn { background: var(--glass); color: var(--ink); font-size: 21px; font-weight: 600;
+  border: 1px solid var(--line); border-radius: 8px; clip-path: none; padding: 6px 14px; box-shadow: 0 0 16px rgba(53,230,255,.25); }
+.phrase.gold { color: var(--amber); border-color: rgba(255,196,107,.6); box-shadow: 0 0 16px rgba(255,170,70,.25); }
+.note { background: rgba(53,230,255,.1); color: #bdf5ff; font-size: 18px; font-weight: 500; border: 1px dashed var(--line); border-radius: 10px; box-shadow: none; }
+
+/* Decorations tinted to match */
+.sticker { filter: saturate(.75) brightness(.95) drop-shadow(0 0 9px var(--neon)); }
+.spark { text-shadow: 0 0 10px var(--neon), 0 0 20px var(--neon); }
+.cloud { opacity: .07; }
+
+/* Controls, pop-up and greeting */
+.controls, .modal-card, .greet-card { background: var(--glass); border: 1px solid var(--line); box-shadow: 0 0 40px rgba(53,230,255,.25); }
+.controls button, #closeModal { background: rgba(53,230,255,.13); color: var(--ink); }
+.controls button:hover { background: var(--neon); color: #03101c; }
+#closeModal { background: #0a1d34; z-index: 2; }
+#modal { background: rgba(1,5,12,.86); }
+.modal-card { background: #081a30; border-radius: 18px; }
+#modalTitle { font-size: 1.7rem; color: var(--neon); margin: 14px 0 8px; }
+#modalPrayer { font-size: 1.2rem; font-weight: 500; }
+#modalVerse { color: var(--amber); }
+#greeting { background: radial-gradient(circle at 50% 30%, #12486a 0, #071a31 40%, #02060f 100%); }
+.greet-kicker { color: var(--amber); }
+.greet-card h1 { font-size: clamp(1.6rem, 7vw, 2.2rem); font-weight: 800; color: var(--neon); }
+.greet-card #greetText { font-size: 1.2rem; font-weight: 500; }
+#yesBtn { color: #03101c; background: linear-gradient(135deg, #7ff3ff, #25bfe8); box-shadow: 0 0 30px rgba(53,230,255,.8); }
+.dots i { background: #24405c; }

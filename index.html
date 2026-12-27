@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MENSAHERA – Vision Board 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- New Year greeting: three YES clicks reveal the board -->
+  <section id="greeting" aria-live="polite">
+    <div class="greet-card">
+      <p class="greet-kicker">✦ Happy New Year 2027 ✦</p>
+      <h1 id="greetTitle"></h1>
+      <p id="greetText"></p>
+      <button id="yesBtn" type="button">YES</button>
+      <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+  </section>
+
+  <!-- The vision board -->
+  <main id="app" hidden>
+    <div id="viewport">
+      <div id="stage">
+        <div id="board">
+          <div class="bg sky"></div>
+          <div class="bg ocean"></div>
+          <div id="decor"></div>
+
+          <header class="center">
+            <p class="brand">MENSAHERA</p>
+            <h2>VISION BOARD<br><span>2027</span></h2>
+            <p class="tagline">“A Year of Faith, Restoration, Abundance, and Answered Prayers.”</p>
+            <p class="verse">“For with God nothing shall be impossible.”<br><b>— Luke 1:37</b></p>
+          </header>
+
+          <div id="photos"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="butterflies" aria-hidden="true"></div>
+
+    <nav class="controls" aria-label="Board controls">
+      <button type="button" id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button>
+      <button type="button" id="zoomFit" title="Fit to screen">Fit</button>
+      <button type="button" id="zoomIn" title="Zoom in" aria-label="Zoom in">+</button>
+      <button type="button" id="fullBtn">⛶ Fullscreen</button>
+      <button type="button" id="replayBtn">↺ Replay greeting</button>
+    </nav>
+  </main>
+
+  <!-- Enlarged picture with prayer -->
+  <div id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" id="closeModal" aria-label="Close">×</button>
+      <div id="modalArt"></div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalPrayer"></p>
+      <p id="modalVerse"></p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
