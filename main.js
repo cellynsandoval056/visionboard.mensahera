@@ -308,7 +308,7 @@ let clicks = 0;
 function placeYes() {
   const [left, top, turn] = spots[clicks];
   Object.assign($("yesBtn").style, { left, top, rotate: turn + "deg" });
-  $("yesHint").textContent = ["Tap YES", "Oops, it moved! Tap it again ♡", "One last time, Ate!"][clicks];
+  $("yesHint").textContent = ["Tap YES", "Oops, it moved! Tap it again ♡", "One last time!"][clicks];
 }
 
 $("thanksBtn").addEventListener("click", () => { clicks = 0; placeYes(); show("screen3"); });
