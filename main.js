@@ -23,7 +23,7 @@ const items = [
     title: "Ipon 2027",
     about: "This is my savings goal for the year. Ipon means setting money aside on purpose, so there is something ready for needs, emergencies and future plans.",
     how: "Save a set amount regularly, track it, and think twice before spending on wants.",
-    photo: "", x: 45, y: 40, w: 300, r: -7,
+    photo: "", x: 35, y: 45, w: 345, r: -5,
     prayer: "Lord, teach me to save with discipline and to be a faithful steward. I am building my ipon one peso at a time.",
     verse: "“Commit thy works unto the Lord, and thy thoughts shall be established.” — Proverbs 16:3",
     art: () => scene("#e6fbfd", "#a8e4ec",
@@ -35,7 +35,7 @@ const items = [
     title: "Family Health",
     about: "This frame is for my family's health, safety and time together. They are one of the biggest reasons I keep going.",
     how: "Pray for them daily, make time for them, and encourage healthy habits at home.",
-    photo: "", x: 390, y: 30, w: 300, r: 4,
+    photo: "", x: 428, y: 35, w: 345, r: 3,
     prayer: "Father, cover my family with Your protection. Keep us healthy, close, and full of love.",
     verse: "“As for me and my house, we will serve the Lord.” — Joshua 24:15",
     art: () => scene("#bdeaf7", "#fdf3d6",
@@ -46,7 +46,7 @@ const items = [
     title: "Thesis Completed",
     about: "A thesis is a research study that shows what we have learned. This goal is to finish ours well and defend it with confidence.",
     how: "Work in small steps with my group, meet deadlines, welcome feedback and practice for the defense.",
-    photo: "", x: 915, y: 40, w: 300, r: -4,
+    photo: "", x: 820, y: 45, w: 345, r: -3,
     prayer: "Lord, give me and my group clear minds, patience, and courage to finish our research and defend it well.",
     verse: "“I can do all things through Christ which strengtheneth me.” — Philippians 4:13",
     art: () => scene("#d9f8fb", "#b8dcef",
@@ -59,7 +59,7 @@ const items = [
     title: "Latin Honors",
     about: "Latin honors recognize outstanding grades at graduation, usually as Cum Laude, Magna Cum Laude or Summa Cum Laude. Each school sets its own requirements.",
     how: "Know my school's requirements, protect my grades and give every subject my best.",
-    photo: "", x: 1245, y: 35, w: 305, r: 6,
+    photo: "", x: 35, y: 450, w: 345, r: 4,
     prayer: "I offer my studies to You, Lord. May my hard work bloom into honors that give You glory and make my family proud.",
     verse: "“Whatsoever ye do, do it heartily, as to the Lord.” — Colossians 3:23",
     art: () => scene("#cfeefa", "#fff0c9",
@@ -71,7 +71,7 @@ const items = [
     title: "Cell Group Restoration",
     about: "A cell group is a small group that meets to pray, study the Bible and care for one another. This goal is to be whole and close again.",
     how: "Pray for each member, reach out, invite gently and show up faithfully.",
-    photo: "", x: 20, y: 385, w: 345, r: 5,
+    photo: "", x: 28, y: 850, w: 290, r: 4,
     prayer: "Father, gather us again. Restore our cell group, heal what was broken, and set our hearts on fire for You.",
     verse: "“Where two or three are gathered together in my name, there am I in the midst of them.” — Matthew 18:20",
     art: () => scene("#ffe9b8", "#9fdbe6",
@@ -83,7 +83,7 @@ const items = [
     title: "God First",
     about: "This is the foundation of the whole board: putting my relationship with God above every other plan.",
     how: "Begin the day in prayer, read the Bible, worship and trust His timing.",
-    photo: "", x: 1235, y: 380, w: 340, r: -5,
+    photo: "", x: 820, y: 450, w: 345, r: -4,
     prayer: "Lord, be first in my mornings, my plans, and my heart. Draw me closer to You every day of 2027.",
     verse: "“Seek ye first the kingdom of God, and his righteousness.” — Matthew 6:33",
     art: () => scene("#8fd3ee", "#fff2cc",
@@ -97,7 +97,7 @@ const items = [
     title: "Academic Excellence",
     about: "This is about learning well, not only getting high grades, especially in programming and my other studies.",
     how: "Keep a study schedule, practice coding often, ask questions and rest properly.",
-    photo: "", x: 40, y: 760, w: 330, r: -4,
+    photo: "", x: 428, y: 1360, w: 345, r: 3,
     prayer: "Grant me focus and wisdom. May every study session and every line of code grow my skill.",
     verse: "“If any of you lack wisdom, let him ask of God.” — James 1:5",
     art: () => scene("#d6f6fa", "#aacde8",
@@ -109,7 +109,7 @@ const items = [
     title: "Becoming My Best",
     about: "This frame stands for personal growth: confidence, discipline and self-love.",
     how: "Keep small promises to myself, speak to myself kindly and learn from mistakes.",
-    photo: "", x: 395, y: 880, w: 290, r: 5,
+    photo: "", x: 882, y: 850, w: 290, r: -4,
     prayer: "I am fearfully and wonderfully made. I choose confidence, discipline, and kindness toward myself.",
     verse: "“I am fearfully and wonderfully made.” — Psalm 139:14",
     art: () => scene("#ffd9e3", "#c9f4f8",
@@ -120,7 +120,7 @@ const items = [
     title: "IT Career",
     about: "This is my hope for a career in technology and software development, leading to good opportunities and financial independence.",
     how: "Build projects, create a portfolio, learn new skills and look for internships or job openings.",
-    photo: "", x: 715, y: 865, w: 320, r: -3,
+    photo: "", x: 35, y: 1350, w: 345, r: -4,
     prayer: "Lord, open the right doors in tech. Let me build software that helps people and provides for my future.",
     verse: "“For I know the thoughts that I think toward you… thoughts of peace.” — Jeremiah 29:11",
     art: () => scene("#1b6f86", "#3fc1d4",
@@ -132,7 +132,7 @@ const items = [
     title: "Healthy & Whole",
     about: "Wellness means caring for the body and the mind: movement, good food, rest and peace.",
     how: "Move regularly, eat balanced meals, sleep enough and make time to recharge.",
-    photo: "", x: 1060, y: 880, w: 290, r: 6,
+    photo: "", x: 820, y: 1350, w: 345, r: 5,
     prayer: "Help me care for the body and mind You gave me, with movement, nourishing food, rest, and peace.",
     verse: "“I will both lay me down in peace, and sleep.” — Psalm 4:8",
     art: () => scene("#e4fbe9", "#b9ebee",
@@ -144,7 +144,7 @@ const items = [
     title: "Travel & Memories",
     about: "This frame is for seeing beautiful places and making memories with the people I love.",
     how: "Set aside a travel fund, plan ahead and enjoy each moment.",
-    photo: "", x: 1260, y: 750, w: 310, r: -6,
+    photo: "", x: 410, y: 1668, w: 380, r: -2,
     prayer: "Lord, bless my journeys. Let me see the beauty You made and come home with joyful memories.",
     verse: "“The Lord shall preserve thy going out and thy coming in.” — Psalm 121:8",
     art: () => scene("#7fd0f0", "#fde9c4",
@@ -156,7 +156,7 @@ const items = [
     title: "Answered Prayers",
     about: "This stands for the blessings and breakthroughs I am trusting God for, including peace, happiness and restoration.",
     how: "Keep praying, write down my requests, and give thanks as each one is answered.",
-    photo: "", x: 712, y: 40, w: 180, r: 3,
+    photo: "", x: 428, y: 440, w: 345, r: -2,
     prayer: "Thank You in advance, Lord, for breakthroughs, restoration, peace, and happiness in Your perfect timing.",
     verse: "“All things, whatsoever ye shall ask in prayer, believing, ye shall receive.” — Matthew 21:22",
     art: () => scene("#c9b8f0", "#ffe6b0",
@@ -167,12 +167,12 @@ const items = [
 ];
 
 const phrases = [
-  ["Ipon 2027", 60, 318, -5, "gold"], ["Financial Abundance", 205, 345, 3, "torn"], ["Healthy Family", 465, 310, -3, "aqua"],
-  ["Thesis Completed", 955, 310, 4, "gold"], ["Latin Honors", 1285, 322, -4, "torn"], ["Cell Group Restoration", 70, 708, -4, "aqua"],
-  ["Academic Excellence", 85, 1125, 3, "torn"], ["God First", 1385, 695, 5, "gold"], ["Answered Prayers", 700, 288, -2, "torn"],
-  ["Financial Freedom", 376, 752, -4, "gold wrap"], ["Stronger Faith", 1083, 488, 4, "aqua wrap"], ["Successful Future", 725, 1140, -2, "torn"],
-  ["Healing and Restoration", 378, 488, -4, "torn wrap"], ["Peace and Happiness", 1083, 730, -3, "gold wrap"], ["Blessed Beyond Measure", 376, 838, 3, "aqua wrap"],
-  ["God's Perfect Timing", 1070, 838, -3, "torn wrap"], ["Dreams Come True", 1345, 1100, 4, "aqua"], ["2027 Is My Year", 1080, 1140, -4, "gold"]
+  ["Ipon 2027", 55, 372, -4, "gold"], ["Financial Abundance", 260, 380, 3, "torn"], ["Healthy Family", 580, 372, -3, "aqua"], ["Thesis Completed", 900, 378, 4, "gold"],
+  ["Latin Honors", 70, 776, -3, "torn"], ["Answered Prayers", 350, 770, 2, "torn"], ["Stronger Faith", 660, 778, -3, "aqua"], ["God First", 950, 772, 4, "gold"],
+  ["Cell Group Restoration", 45, 1140, -3, "aqua"], ["Financial Freedom", 75, 1205, 3, "gold"],
+  ["Healing and Restoration", 880, 1138, 3, "torn"], ["Peace and Happiness", 900, 1204, -3, "gold"],
+  ["Academic Excellence", 75, 1680, -3, "torn"], ["Blessed Beyond Measure", 60, 1760, 3, "aqua"], ["Successful Future", 85, 1915, -2, "torn"],
+  ["God's Perfect Timing", 860, 1680, 3, "torn"], ["Dreams Come True", 885, 1760, -3, "aqua"], ["2027 Is My Year", 900, 1915, 3, "gold"]
 ];
 
 /* ---------- Build the collage ---------- */
@@ -192,26 +192,26 @@ function add(cls, x, y, html = "", r = 0, extra = {}) {
 const butterfly = (color = "#2f9fd6") =>
   `<svg viewBox="0 0 60 48" width="1em"><g fill="${color}" stroke="#fff" stroke-width="1.5"><path d="M29 24C20-4-4 2 4 18Q8 27 29 26ZM31 24C40-4 64 2 56 18Q52 27 31 26Z"/><path d="M29 26C10 24 6 46 19 45Q27 43 29 28ZM31 26C50 24 54 46 41 45Q33 43 31 28Z"/></g><rect x="28.5" y="14" width="3" height="28" rx="1.5" fill="#11576b"/></svg>`;
 
-[[120, 330], [640, 60], [1180, 580], [330, 1000]].forEach(([x, y], i) => add("cloud", x, y, "", 0, { animationDelay: -i * 3 + "s" }));
+[[60, 380], [800, 40], [930, 800], [180, 1640]].forEach(([x, y], i) => add("cloud", x, y, "", 0, { animationDelay: -i * 3 + "s" }));
 
-[["Pray first,<br>then plan. ♡", 376, 398, -5], ["Discipline<br>today, freedom<br>tomorrow.", 376, 618, 3],
- ["Trust the<br>process ✨", 1074, 405, 4], ["Salamat, Lord,<br>for what's<br>coming!", 1074, 582, -3]]
+[["Pray first,<br>then plan. ♡", 92, 1255, -4], ["Trust the<br>process ✨", 948, 1255, 4],
+ ["Discipline<br>today, freedom<br>tomorrow.", 140, 1825, 3], ["Salamat, Lord,<br>for what's<br>coming!", 905, 1825, -3]]
   .forEach(([t, x, y, r]) => add("note", x, y, t, r));
 
 phrases.forEach(([t, x, y, r, style]) => add("phrase " + style, x, y, t, r));
 
 // Butterflies, hearts, doves, crosses, ribbons
-[[345, 130, -15], [1205, 250, 18], [1185, 790, -20], [690, 1075, 12]]
+[[380, 250, -15], [780, 690, 18], [330, 1030, 14], [830, 1090, -20], [370, 1880, 12]]
   .forEach(([x, y, r]) => add("sticker", x, y, butterfly(), r, { fontSize: "54px" }));
-[["💙", 355, 240, -10, 38], ["🤍", 1050, 860, 12, 40], ["💙", 1210, 560, 8, 34], ["🕊️", 530, 365, -8, 66], ["🕊️", 990, 365, 8, 58],
- ["🎀", 1530, 15, 14, 52], ["🎀", 15, 12, -18, 52], ["🤍", 660, 250, 6, 32], ["☁️", 1205, 100, 0, 46]]
+[["💙", 385, 680, -10, 38], ["🤍", 775, 250, 12, 40], ["💙", 800, 1880, 8, 34], ["🕊️", 328, 825, -8, 66], ["🕊️", 800, 825, 8, 58],
+ ["🎀", 1130, 15, 14, 52], ["🎀", 15, 12, -18, 52], ["🤍", 330, 1250, 6, 32], ["☁️", 385, 420, 0, 46]]
   .forEach(([c, x, y, r, s]) => add("sticker", x, y, c, r, { fontSize: s + "px" }));
-[[505, 690], [885, 240], [1545, 660], [380, 1130]].forEach(([x, y]) =>
+[[385, 130], [790, 1600], [1150, 1110], [40, 1320]].forEach(([x, y]) =>
   add("sticker", x, y, `<svg width="34" height="48" viewBox="0 0 34 48"><path d="M13 0h8v13h13v8H21v27h-8V21H0v-8h13Z" fill="#e2b13c" stroke="#fff" stroke-width="2"/></svg>`));
 
 // Sparkles at fixed, spread-out positions
 for (let i = 0; i < 46; i++) {
-  add("spark", (i * 373 + 60) % 1570, (i * 241 + 30) % 1170, i % 3 ? "✦" : "✧", 0,
+  add("spark", (i * 373 + 60) % 1170, (i * 241 + 30) % 1970, i % 3 ? "✦" : "✧", 0,
     { fontSize: 16 + (i % 5) * 6 + "px", animationDelay: -(i % 9) * .3 + "s" });
 }
 
@@ -332,7 +332,7 @@ $("replayBtn").addEventListener("click", () => {
 
 /* ---------- Zoom and pan ---------- */
 const viewport = $("viewport"), stage = $("stage");
-const W = 1600, H = 1200, MAX = 3;
+const W = 1200, H = 2000, MAX = 3;
 let scale = 1, tx = 0, ty = 0, minScale = .2, par = { x: 0, y: 0 };
 
 function render(smooth = false) {
