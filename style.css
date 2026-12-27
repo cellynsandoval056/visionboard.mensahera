@@ -19,11 +19,11 @@ button:focus-visible { outline: 3px solid #e2a62c; outline-offset: 3px; }
 #app, #viewport { position: fixed; inset: 0; }
 #viewport { overflow: hidden; touch-action: none; cursor: grab; }
 #viewport.dragging { cursor: grabbing; }
-#stage { position: absolute; left: 0; top: 0; width: 1600px; height: 1200px; transform-origin: 0 0; }
+#stage { position: absolute; left: 0; top: 0; width: 1200px; height: 2000px; transform-origin: 0 0; }
 #stage.smooth { transition: transform .35s ease; }
 
 /* ---------- Board (fixed 1600 × 1200 canvas, scaled as one piece) ---------- */
-#board { position: relative; width: 1600px; height: 1200px; overflow: hidden; box-shadow: 0 30px 80px rgba(17,87,107,.35); }
+#board { position: relative; width: 1200px; height: 2000px; overflow: hidden; box-shadow: 0 30px 80px rgba(17,87,107,.35); }
 .bg { position: absolute; pointer-events: none; }
 .sky { inset: 0; background:
   radial-gradient(ellipse at 50% 45%, rgba(255,255,255,.95), transparent 45%),
@@ -52,7 +52,7 @@ button:focus-visible { outline: 3px solid #e2a62c; outline-offset: 3px; }
 
 /* ---------- Centerpiece ---------- */
 .center {
-  position: absolute; z-index: 4; left: 545px; top: 380px; width: 510px; height: 475px;
+  position: absolute; z-index: 4; left: 345px; top: 850px; width: 510px; height: 475px;
   display: flex; flex-direction: column; justify-content: center; text-align: center; padding: 18px 24px;
   background: rgba(255,255,255,.93); border-radius: 46% 54% 48% 52% / 12% 10% 12% 10%;
   border: 3px solid var(--gold); outline: 9px solid rgba(255,255,255,.75);
