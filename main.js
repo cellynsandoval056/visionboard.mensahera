@@ -264,10 +264,10 @@ const verses = [
   ["Behold, I will do a new thing; now it shall spring forth.", "Isaiah 43:19"],
   ["His compassions fail not. They are new every morning: great is thy faithfulness.", "Lamentations 3:22-23"],
   ["My grace is sufficient for thee.", "2 Corinthians 12:9"],
-  ["If any man be in Christ, he is a new creature.", "2 Corinthians 5:17"],
+  ["Therefore, if anyone is in Christ, he is a new creation. The old has gone; the new has come.", "2 Corinthians 5:17"],
   ["All things work together for good to them that love God.", "Romans 8:28"],
-  ["Rejoice evermore. Pray without ceasing.", "1 Thessalonians 5:16-17"],
-  ["Be strong and of a good courage; be not afraid.", "Joshua 1:9"],
+  ["Rejoice always. Pray without ceasing.", "1 Thessalonians 5:16-17"],
+  ["Be strong and courageous. Do not be afraid", "Joshua 1:9"],
   ["Come unto me, all ye that labour and are heavy laden, and I will give you rest.", "Matthew 11:28"],
   ["Let all your things be done with charity.", "1 Corinthians 16:14"]
 ];
