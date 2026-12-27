@@ -20,7 +20,10 @@ const heart = (x, y, s, f) => `<path transform="translate(${x} ${y}) scale(${s})
 
 const items = [
   {
-    title: "Ipon 2027", photo: "", x: 45, y: 40, w: 300, r: -7,
+    title: "Ipon 2027",
+    about: "This is my savings goal for the year. Ipon means setting money aside on purpose, so there is something ready for needs, emergencies and future plans.",
+    how: "Save a set amount regularly, track it, and think twice before spending on wants.",
+    photo: "", x: 45, y: 40, w: 300, r: -7,
     prayer: "Lord, teach me to save with discipline and to be a faithful steward. I am building my ipon one peso at a time.",
     verse: "“Commit thy works unto the Lord, and thy thoughts shall be established.” — Proverbs 16:3",
     art: () => scene("#e6fbfd", "#a8e4ec",
@@ -29,7 +32,10 @@ const items = [
       R(22, 154, 196, 12, "#fff", 6) + R(22, 154, 140, 12, "#e2a62c", 6), "g0")
   },
   {
-    title: "Family Health", photo: "", x: 390, y: 30, w: 300, r: 4,
+    title: "Family Health",
+    about: "This frame is for my family's health, safety and time together. They are one of the biggest reasons I keep going.",
+    how: "Pray for them daily, make time for them, and encourage healthy habits at home.",
+    photo: "", x: 390, y: 30, w: 300, r: 4,
     prayer: "Father, cover my family with Your protection. Keep us healthy, close, and full of love.",
     verse: "“As for me and my house, we will serve the Lord.” — Joshua 24:15",
     art: () => scene("#bdeaf7", "#fdf3d6",
@@ -37,7 +43,10 @@ const items = [
       person(62, 82, 1.45, "#1b8fa8") + person(130, 88, 1.35, "#f08a8a") + person(182, 108, 1, "#f4c542") + person(98, 112, .9, "#7b9fe0") + heart(122, 40, 1.3, "#ef6f86"), "g1")
   },
   {
-    title: "Thesis Completed", photo: "", x: 915, y: 40, w: 300, r: -4,
+    title: "Thesis Completed",
+    about: "A thesis is a research study that shows what we have learned. This goal is to finish ours well and defend it with confidence.",
+    how: "Work in small steps with my group, meet deadlines, welcome feedback and practice for the defense.",
+    photo: "", x: 915, y: 40, w: 300, r: -4,
     prayer: "Lord, give me and my group clear minds, patience, and courage to finish our research and defend it well.",
     verse: "“I can do all things through Christ which strengtheneth me.” — Philippians 4:13",
     art: () => scene("#d9f8fb", "#b8dcef",
@@ -47,7 +56,10 @@ const items = [
       C(206, 34, 20, "#e2a62c") + P("M196 34l7 8 13-15", "none", "#fff", 5), "g2")
   },
   {
-    title: "Latin Honors", photo: "", x: 1245, y: 35, w: 305, r: 6,
+    title: "Latin Honors",
+    about: "Latin honors recognize outstanding grades at graduation, usually as Cum Laude, Magna Cum Laude or Summa Cum Laude. Each school sets its own requirements.",
+    how: "Know my school's requirements, protect my grades and give every subject my best.",
+    photo: "", x: 1245, y: 35, w: 305, r: 6,
     prayer: "I offer my studies to You, Lord. May my hard work bloom into honors that give You glory and make my family proud.",
     verse: "“Whatsoever ye do, do it heartily, as to the Lord.” — Colossians 3:23",
     art: () => scene("#cfeefa", "#fff0c9",
@@ -56,7 +68,10 @@ const items = [
       R(176, 122, 54, 20, "#fffbea", 8) + R(197, 120, 9, 24, "#ef6f86") + T(42, 92, "✦", 30, "#e2a62c") + T(202, 40, "✦", 24, "#e2a62c"), "g3")
   },
   {
-    title: "Cell Group Restoration", photo: "", x: 20, y: 385, w: 345, r: 5,
+    title: "Cell Group Restoration",
+    about: "A cell group is a small group that meets to pray, study the Bible and care for one another. This goal is to be whole and close again.",
+    how: "Pray for each member, reach out, invite gently and show up faithfully.",
+    photo: "", x: 20, y: 385, w: 345, r: 5,
     prayer: "Father, gather us again. Restore our cell group, heal what was broken, and set our hearts on fire for You.",
     verse: "“Where two or three are gathered together in my name, there am I in the midst of them.” — Matthew 18:20",
     art: () => scene("#ffe9b8", "#9fdbe6",
@@ -65,7 +80,10 @@ const items = [
       R(88, 154, 64, 18, "#8a5a3c", 3) + P("M92 156Q106 148 120 157Q134 148 148 156V166Q134 160 120 168Q106 160 92 166Z", "#fff"), "g4")
   },
   {
-    title: "God First", photo: "", x: 1235, y: 380, w: 340, r: -5,
+    title: "God First",
+    about: "This is the foundation of the whole board: putting my relationship with God above every other plan.",
+    how: "Begin the day in prayer, read the Bible, worship and trust His timing.",
+    photo: "", x: 1235, y: 380, w: 340, r: -5,
     prayer: "Lord, be first in my mornings, my plans, and my heart. Draw me closer to You every day of 2027.",
     verse: "“Seek ye first the kingdom of God, and his righteousness.” — Matthew 6:33",
     art: () => scene("#8fd3ee", "#fff2cc",
@@ -76,7 +94,10 @@ const items = [
       P("M46 130Q74 120 104 136M46 143Q74 133 104 149M136 136Q164 120 194 130M136 149Q164 133 194 143", "none", "#9aaab4", 2.5), "g5")
   },
   {
-    title: "Academic Excellence", photo: "", x: 40, y: 760, w: 330, r: -4,
+    title: "Academic Excellence",
+    about: "This is about learning well, not only getting high grades, especially in programming and my other studies.",
+    how: "Keep a study schedule, practice coding often, ask questions and rest properly.",
+    photo: "", x: 40, y: 760, w: 330, r: -4,
     prayer: "Grant me focus and wisdom. May every study session and every line of code grow my skill.",
     verse: "“If any of you lack wisdom, let him ask of God.” — James 1:5",
     art: () => scene("#d6f6fa", "#aacde8",
@@ -85,7 +106,10 @@ const items = [
       C(204, 58, 28, "#fff") + T(204, 68, "A+", 27, "#e2645a") + R(174, 140, 54, 13, "#f08a8a", 2) + R(170, 154, 60, 13, "#3fc1d4", 2) + R(0, 167, 240, 13, "#c9a27a"), "g6")
   },
   {
-    title: "Becoming My Best", photo: "", x: 395, y: 880, w: 290, r: 5,
+    title: "Becoming My Best",
+    about: "This frame stands for personal growth: confidence, discipline and self-love.",
+    how: "Keep small promises to myself, speak to myself kindly and learn from mistakes.",
+    photo: "", x: 395, y: 880, w: 290, r: 5,
     prayer: "I am fearfully and wonderfully made. I choose confidence, discipline, and kindness toward myself.",
     verse: "“I am fearfully and wonderfully made.” — Psalm 139:14",
     art: () => scene("#ffd9e3", "#c9f4f8",
@@ -93,7 +117,10 @@ const items = [
       person(84, 92, .95, "#7b5fc0") + heart(46, 48, 1.2, "#ef6f86") + T(202, 112, "✦", 26, "#fff"), "g7")
   },
   {
-    title: "IT Career", photo: "", x: 715, y: 865, w: 320, r: -3,
+    title: "IT Career",
+    about: "This is my hope for a career in technology and software development, leading to good opportunities and financial independence.",
+    how: "Build projects, create a portfolio, learn new skills and look for internships or job openings.",
+    photo: "", x: 715, y: 865, w: 320, r: -3,
     prayer: "Lord, open the right doors in tech. Let me build software that helps people and provides for my future.",
     verse: "“For I know the thoughts that I think toward you… thoughts of peace.” — Jeremiah 29:11",
     art: () => scene("#1b6f86", "#3fc1d4",
@@ -102,7 +129,10 @@ const items = [
       R(160, 126, 62, 42, "#8a5a3c", 6) + P("M178 126v-9h26v9", "none", "#8a5a3c", 5) + R(184, 140, 14, 9, "#f4c542", 2), "g8")
   },
   {
-    title: "Healthy & Whole", photo: "", x: 1060, y: 880, w: 290, r: 6,
+    title: "Healthy & Whole",
+    about: "Wellness means caring for the body and the mind: movement, good food, rest and peace.",
+    how: "Move regularly, eat balanced meals, sleep enough and make time to recharge.",
+    photo: "", x: 1060, y: 880, w: 290, r: 6,
     prayer: "Help me care for the body and mind You gave me, with movement, nourishing food, rest, and peace.",
     verse: "“I will both lay me down in peace, and sleep.” — Psalm 4:8",
     art: () => scene("#e4fbe9", "#b9ebee",
@@ -111,7 +141,10 @@ const items = [
       R(150, 96, 38, 66, "#3fc1d4", 10) + R(160, 84, 18, 14, "#11576b", 3) + P("M20 44h22l8-16 12 32 9-16h24", "none", "#ef6f86", 4), "g9")
   },
   {
-    title: "Travel & Memories", photo: "", x: 1260, y: 750, w: 310, r: -6,
+    title: "Travel & Memories",
+    about: "This frame is for seeing beautiful places and making memories with the people I love.",
+    how: "Set aside a travel fund, plan ahead and enjoy each moment.",
+    photo: "", x: 1260, y: 750, w: 310, r: -6,
     prayer: "Lord, bless my journeys. Let me see the beauty You made and come home with joyful memories.",
     verse: "“The Lord shall preserve thy going out and thy coming in.” — Psalm 121:8",
     art: () => scene("#7fd0f0", "#fde9c4",
@@ -120,7 +153,10 @@ const items = [
       P("M108 42l38-8-14-18 9-2 27 15 20-4q10 3-2 9l-21 6-17 23-8 1 6-20-24 6z", "#fff"), "g10")
   },
   {
-    title: "Answered Prayers", photo: "", x: 712, y: 40, w: 180, r: 3,
+    title: "Answered Prayers",
+    about: "This stands for the blessings and breakthroughs I am trusting God for, including peace, happiness and restoration.",
+    how: "Keep praying, write down my requests, and give thanks as each one is answered.",
+    photo: "", x: 712, y: 40, w: 180, r: 3,
     prayer: "Thank You in advance, Lord, for breakthroughs, restoration, peace, and happiness in Your perfect timing.",
     verse: "“All things, whatsoever ye shall ask in prayer, believing, ye shall receive.” — Matthew 21:22",
     art: () => scene("#c9b8f0", "#ffe6b0",
@@ -207,37 +243,92 @@ for (let i = 0; i < 5; i++) {
   $("butterflies").appendChild(f);
 }
 
-/* ---------- Greeting: three YES clicks ---------- */
-const steps = [
-  ["Hello, 2027!", "Are you ready to welcome a new year of faith?"],
-  ["One more time…", "Do you believe God can restore, provide, and answer prayers?"],
-  ["Last one!", "Will you claim it and work for it this year?"]
+/* ---------- Envelopes, letter and verse ---------- */
+// King James Version
+const verses = [
+  ["The Lord bless thee, and keep thee.", "Numbers 6:24"],
+  ["For with God nothing shall be impossible.", "Luke 1:37"],
+  ["I can do all things through Christ which strengtheneth me.", "Philippians 4:13"],
+  ["Commit thy works unto the Lord, and thy thoughts shall be established.", "Proverbs 16:3"],
+  ["Trust in the Lord with all thine heart; and lean not unto thine own understanding.", "Proverbs 3:5"],
+  ["The Lord is my shepherd; I shall not want.", "Psalm 23:1"],
+  ["Be still, and know that I am God.", "Psalm 46:10"],
+  ["God is our refuge and strength, a very present help in trouble.", "Psalm 46:1"],
+  ["This is the day which the Lord hath made; we will rejoice and be glad in it.", "Psalm 118:24"],
+  ["Delight thyself also in the Lord; and he shall give thee the desires of thine heart.", "Psalm 37:4"],
+  ["Thy word is a lamp unto my feet, and a light unto my path.", "Psalm 119:105"],
+  ["Weeping may endure for a night, but joy cometh in the morning.", "Psalm 30:5"],
+  ["Casting all your care upon him; for he careth for you.", "1 Peter 5:7"],
+  ["Fear thou not; for I am with thee.", "Isaiah 41:10"],
+  ["They that wait upon the Lord shall renew their strength.", "Isaiah 40:31"],
+  ["Behold, I will do a new thing; now it shall spring forth.", "Isaiah 43:19"],
+  ["His compassions fail not. They are new every morning: great is thy faithfulness.", "Lamentations 3:22-23"],
+  ["My grace is sufficient for thee.", "2 Corinthians 12:9"],
+  ["If any man be in Christ, he is a new creature.", "2 Corinthians 5:17"],
+  ["All things work together for good to them that love God.", "Romans 8:28"],
+  ["Rejoice evermore. Pray without ceasing.", "1 Thessalonians 5:16-17"],
+  ["Be strong and of a good courage; be not afraid.", "Joshua 1:9"],
+  ["Come unto me, all ye that labour and are heavy laden, and I will give you rest.", "Matthew 11:28"],
+  ["Let all your things be done with charity.", "1 Corinthians 16:14"]
 ];
-let step = 0;
 
-function showStep() {
-  $("greetTitle").textContent = steps[step][0];
-  $("greetText").textContent = steps[step][1];
-  document.querySelectorAll(".dots i").forEach((d, i) => d.classList.toggle("on", i < step));
+// A random verse for each visitor; the same person keeps their verse on revisits
+function myVerse() {
+  let n = -1;
+  try { n = Number(localStorage.getItem("mensaheraVerse") ?? -1); } catch (e) {}
+  if (!verses[n]) {
+    n = Math.floor(Math.random() * verses.length);
+    try { localStorage.setItem("mensaheraVerse", n); } catch (e) {}
+  }
+  return verses[n];
+}
+const [verse, ref] = myVerse();
+$("verseText").textContent = "“" + verse + "”";
+$("verseRef").textContent = "— " + ref;
+
+function show(id) {
+  ["screen1", "screen2", "screen3"].forEach((s) => ($(s).hidden = s !== id));
+  if (id) $(id).scrollTop = 0;
 }
 
+let opening = null;
+$("envelope1").addEventListener("click", () => {
+  if (opening) return;
+  $("envelope1").classList.add("open");
+  opening = setTimeout(() => {
+    show("screen2");
+    $("letterTitle").focus({ preventScroll: true });
+  }, 1700);
+});
+
+// YES moves around the envelope; the third click opens the board
+const spots = [["50%", "88%", 0], ["80%", "13%", 10], ["18%", "50%", -10]];
+let clicks = 0;
+
+function placeYes() {
+  const [left, top, turn] = spots[clicks];
+  Object.assign($("yesBtn").style, { left, top, rotate: turn + "deg" });
+  $("yesHint").textContent = ["Tap YES", "Oops, it moved! Tap it again ♡", "One last time, Ate!"][clicks];
+}
+
+$("thanksBtn").addEventListener("click", () => { clicks = 0; placeYes(); show("screen3"); });
+
 $("yesBtn").addEventListener("click", () => {
-  step++;
-  if (step < steps.length) return showStep();
-  document.querySelectorAll(".dots i").forEach((d) => d.classList.add("on"));
+  if (++clicks < spots.length) return placeYes();
+  clicks = 0;
+  show(null);
   $("app").hidden = false;
   fit();
-  $("greeting").classList.add("gone");
 });
 
 $("replayBtn").addEventListener("click", () => {
-  step = 0;
-  showStep();
-  fit();
-  $("greeting").classList.remove("gone");
-  setTimeout(() => $("yesBtn").focus(), 100);
+  clearTimeout(opening);
+  opening = null;
+  $("envelope1").classList.remove("open");
+  $("app").hidden = true;
+  show("screen1");
+  $("envelope1").focus();
 });
-showStep();
 
 /* ---------- Zoom and pan ---------- */
 const viewport = $("viewport"), stage = $("stage");
@@ -274,7 +365,7 @@ function zoomAt(factor, cx = viewport.clientWidth / 2, cy = viewport.clientHeigh
 $("zoomIn").addEventListener("click", () => zoomAt(1.35, undefined, undefined, true));
 $("zoomOut").addEventListener("click", () => zoomAt(1 / 1.35, undefined, undefined, true));
 $("zoomFit").addEventListener("click", fit);
-addEventListener("resize", fit);
+addEventListener("resize", () => { if (!$("app").hidden) fit(); });
 
 viewport.addEventListener("wheel", (e) => {
   e.preventDefault();
@@ -347,9 +438,12 @@ function openModal(item, from) {
   lastFocus = from;
   $("modalArt").innerHTML = artFor(item);
   $("modalTitle").textContent = item.title;
+  $("modalAbout").textContent = item.about;
+  $("modalHow").textContent = item.how;
   $("modalPrayer").textContent = item.prayer;
   $("modalVerse").textContent = item.verse;
   $("modal").hidden = false;
+  document.querySelector(".modal-card").scrollTop = 0;
   $("closeModal").focus();
 }
 
